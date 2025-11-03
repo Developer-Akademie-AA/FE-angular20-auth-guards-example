@@ -1,0 +1,8 @@
+<p>First, choose your user status, then click enter:</p>
+<button (click)="authService.login()">Login</button> <button (click)="authService.logout()">Logout</button>
+@if (authService.isLoggedIn) {
+<p class="text-green">Your are logged in</p>
+} @else {
+<p class="text-red">You are not logged in</p>
+}
+<button routerLink="/main">Enter</button>
